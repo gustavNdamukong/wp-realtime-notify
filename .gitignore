@@ -1,0 +1,10 @@
+# npm downloads: rebuild with `npm install` inside websocket-server/
+node_modules/
+
+# Secrets never go in the repository
+.notify-secret
+*-secret
+.env
+
+.DS_Store
+*~
